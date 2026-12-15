@@ -16,7 +16,7 @@
     "@fontsource/lora": "^5.1.0",
     "@fontsource/merriweather": "^5.1.0",
     "@fontsource/patrick-hand": "^5.1.0",
-    "@fontsource/playfair-display": "^5.1.0",
+    "@fontsource/playfair-display": "^5.3.1",
     "@fontsource/quicksand": "^5.1.0",
     "@fontsource/satisfy": "^5.1.0",
     "vue": "^3.5.0"
